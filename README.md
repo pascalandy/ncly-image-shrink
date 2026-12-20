@@ -6,10 +6,17 @@ The longest side fits 2048 pixels by default, without enlargement. JPEG and WebP
 
 ```sh
 ncly image shrink photo.jpg --dry-run
+```
+
+The dry run shows the path to `photo.shrunk.jpg` without creating the copy. Only the actual run checks whether the copy is smaller.
+
+If the path is correct, create the copy.
+
+```sh
 ncly image shrink photo.jpg
 ```
 
-Use `ncly describe image shrink --json` for flags, limits and result fields. A dry run leaves byte saving and publication pending. Inspect an existing copy before choosing `--force`.
+Use `ncly describe image shrink --json` for flags, limits and result fields. Inspect an existing copy before choosing `--force`.
 
 ## Install
 
